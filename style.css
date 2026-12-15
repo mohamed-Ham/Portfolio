@@ -146,3 +146,5 @@ tr:hover td{background:rgba(56,189,248,.05)}
 .ct p{color:var(--muted);font-size:.9rem}
 footer{text-align:center;color:var(--muted);padding:30px;border-top:1px solid var(--line);font-size:.82rem}
 @media (max-width:860px){#accueil,.apropos,.veilles{grid-template-columns:1fr}#accueil h1{font-size:2.4rem}.infos{grid-template-columns:1fr}section{padding:60px 16px}}
+
+.nav-cv{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#0b1120!important;padding:6px 14px;border-radius:20px;font-weight:600}
